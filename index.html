@@ -41,7 +41,6 @@
         color: var(--hero-fg);
       }
 
-      /* RWR 4013 tag */
       .hero-course-tag{
         display: inline-block;
         padding: 0.25rem 0.6rem;
@@ -56,7 +55,6 @@
         margin-bottom: 0.45rem;
       }
 
-      /* Course Project pill (big) */
       .hero-tagline{
         opacity: 1;
         font-size: clamp(1.2rem, 2.4vw, 1.7rem);
@@ -81,7 +79,6 @@
         margin: 0 auto;
       }
 
-      /* Portrait */
       .hero-photo{
         width: 110px;
         height: 110px;
@@ -92,7 +89,6 @@
         margin: 1rem auto 1rem;
       }
 
-      /* Notice / disclaimer bar */
       .notice{
         border-radius: 12px;
         border: 1px solid rgba(255,255,255,0.18);
@@ -189,12 +185,12 @@
       }
 
       /* Cards */
-     .card-soft{
-     border: 1px solid #DCE8D8;
-     box-shadow: 0 8px 24px rgba(82,102,83,0.08);
-     border-radius: 14px;
-     background: #EDF3E9;
-     }
+      .card-soft{
+        border: 1px solid #DCE8D8;
+        box-shadow: 0 8px 24px rgba(82,102,83,0.08);
+        border-radius: 14px;
+        background: #EDF3E9;
+      }
 
       /* Check list */
       .check-list{
@@ -276,7 +272,6 @@
         font-size: 0.9rem;
       }
 
-      /* RoadwayVR template attribution */
       .template-credit{
         margin-top: 1rem;
         padding-top: 1rem;
@@ -308,40 +303,91 @@
         font-size: clamp(0.95rem, 1.2vw, 1.25rem);
         line-height: 1.2;
       }
-      
+
       section.bg-white {
-      background-color: #FFF6F7 !important;
+        background-color: #FFF6F7 !important;
       }
 
       section.bg-light {
-      background-color: #FBEAF0 !important;
+        background-color: #FBEAF0 !important;
       }
-      
+
       .check-list li::before {
-      color: #78917A;
+        color: #78917A;
       }
 
       .intro-video-wrap {
-      border: 2px solid #F0D5E0;
+        border: 2px solid #F0D5E0;
       }
 
       .btn-outline-primary {
-      --bs-btn-color: #78917A;
-      --bs-btn-border-color: #78917A;
-      --bs-btn-hover-bg: #78917A;
-      --bs-btn-hover-border-color: #78917A;
-      --bs-btn-hover-color: #FFFFFF;
+        --bs-btn-color: #78917A;
+        --bs-btn-border-color: #78917A;
+        --bs-btn-hover-bg: #78917A;
+        --bs-btn-hover-border-color: #78917A;
+        --bs-btn-hover-color: #FFFFFF;
+      }
+
+      /* NEW: Rounded project statistics cards */
+      .project-stats {
+        max-width: 1100px;
+        margin: 2rem auto 0;
+      }
+
+      .stat-card {
+        height: 100%;
+        padding: 22px 14px;
+        border-radius: 18px;
+        text-align: center;
+        border: 1px solid #F0D5E0;
+        box-shadow: 0 6px 20px rgba(82,102,83,0.08);
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+      }
+
+      .stat-card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 10px 26px rgba(82,102,83,0.13);
+      }
+
+      .pink-card {
+        background-color: #FFF0F4;
+      }
+
+      .sage-card {
+        background-color: #EDF3EA;
+      }
+
+      .stat-label {
+        font-size: 0.75rem;
+        font-weight: 800;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: #78917A;
+        margin-bottom: 8px;
+      }
+
+      .stat-value {
+        font-size: 1.15rem;
+        font-weight: 800;
+        color: #46564A;
+        margin-bottom: 5px;
+      }
+
+      .stat-description {
+        font-size: 0.85rem;
+        color: #6c757d;
+        margin-bottom: 0;
       }
 
     </style>
   </head>
 
   <body>
+
     <!-- HERO -->
     <header class="hero-banner text-center py-5">
       <div class="container">
 
-        <!-- RWR 4013 tag -->
         <div class="mb-1">
           <span
             class="hero-course-tag"
@@ -351,7 +397,6 @@
           </span>
         </div>
 
-        <!-- Course Project pill -->
         <div class="hero-tagline" id="studioTagline">
           SMRTTECH 4SC3 – Smart Cities and Communities
         </div>
@@ -393,9 +438,11 @@
     </header>
 
     <main>
+
       <!-- PROJECT TITLE + AUTOPLAY VIDEO -->
       <section class="py-3 text-center bg-white">
         <div class="container">
+
           <div
             class="text-muted small text-uppercase mb-4"
             id="projectTitleLabel">
@@ -435,6 +482,47 @@
             Autoplay preview (≈20 seconds): raw video → detections/tracks →
             SUMO baseline → signal timing scenarios → KPI comparison dashboard.
           </p>
+
+          <!-- NEW: PROJECT STATISTICS CARDS -->
+          <div class="project-stats">
+            <div class="row g-3">
+
+              <div class="col-6 col-lg-3">
+                <div class="stat-card pink-card">
+                  <div class="stat-label">Study Area</div>
+                  <div class="stat-value">Finch & Tapscott</div>
+                  <p class="stat-description">Toronto, Ontario</p>
+                </div>
+              </div>
+
+              <div class="col-6 col-lg-3">
+                <div class="stat-card sage-card">
+                  <div class="stat-label">Selected Edge</div>
+                  <div class="stat-value">E16</div>
+                  <p class="stat-description">Traffic flow analysis</p>
+                </div>
+              </div>
+
+              <div class="col-6 col-lg-3">
+                <div class="stat-card sage-card">
+                  <div class="stat-label">Scenarios</div>
+                  <div class="stat-value">HDV vs. CAV</div>
+                  <p class="stat-description">100% vehicle scenarios</p>
+                </div>
+              </div>
+
+              <div class="col-6 col-lg-3">
+                <div class="stat-card pink-card">
+                  <div class="stat-label">Intervention</div>
+                  <div class="stat-value">27s → 18s</div>
+                  <p class="stat-description">Green-phase duration</p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+          <!-- END PROJECT STATISTICS CARDS -->
+
         </div>
       </section>
 
@@ -443,18 +531,19 @@
 
       <section class="py-5 bg-white">
         <div class="container">
+
           <h2 class="section-title h3 text-center mb-4" id="caseTitle">
             Introduction
           </h2>
 
           <div class="row g-4">
+
             <div class="col-lg-4">
               <div class="card card-soft h-100">
                 <div class="card-body">
                   <h3 class="h5 mb-2" id="backgroundTitle">
                     Background
                   </h3>
-
                   <ul class="mb-0" id="backgroundList"></ul>
                 </div>
               </div>
@@ -466,7 +555,6 @@
                   <h3 class="h5 mb-2" id="problemTitle">
                     Problem Statement
                   </h3>
-
                   <ul class="mb-0" id="problemList"></ul>
                 </div>
               </div>
@@ -478,11 +566,11 @@
                   <h3 class="h5 mb-2" id="objectivesTitle">
                     Project Objectives
                   </h3>
-
                   <ul class="mb-0" id="objectivesList"></ul>
                 </div>
               </div>
             </div>
+
           </div>
         </div>
       </section>
@@ -492,6 +580,7 @@
 
       <section class="py-5 bg-white">
         <div class="container">
+
           <h2 class="section-title h3 text-center mb-2" id="overviewTitle">
             Methodology
           </h2>
@@ -506,6 +595,7 @@
             id="stepsRow"
             class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-5 justify-content-center">
           </div>
+
         </div>
       </section>
 
@@ -514,6 +604,7 @@
 
       <section class="py-5 bg-white">
         <div class="container">
+
           <h2 class="section-title h3 text-center mb-2" id="implTitle">
             Methodology Steps (Demo Modules)
           </h2>
@@ -525,6 +616,7 @@
           </p>
 
           <div id="modulesContainer"></div>
+
         </div>
       </section>
 
@@ -533,6 +625,7 @@
 
       <section class="py-5 bg-light">
         <div class="container">
+
           <h2 class="section-title h3 text-center mb-2" id="resultsTitle">
             Results
           </h2>
@@ -544,6 +637,7 @@
 
           <!-- CHARTS -->
           <div class="row g-4 mt-4">
+
             <div class="col-lg-6">
               <div class="card card-soft h-100">
                 <div class="card-body">
@@ -575,6 +669,7 @@
                 </div>
               </div>
             </div>
+
           </div>
 
           <!-- DISCUSSION -->
@@ -582,6 +677,7 @@
             <div class="col-lg-12">
               <div class="card card-soft">
                 <div class="card-body">
+
                   <h3 class="h5 mb-2" id="discussionTitle">
                     Discussion
                   </h3>
@@ -592,10 +688,12 @@
                     class="kpi-note mt-3 mb-0"
                     id="disclaimerLong">
                   </p>
+
                 </div>
               </div>
             </div>
           </div>
+
         </div>
       </section>
 
@@ -604,6 +702,7 @@
 
       <section class="py-5 bg-white">
         <div class="container">
+
           <h2 class="section-title h3 text-center mb-2" id="teamTitle">
             Team & Acknowledgments
           </h2>
@@ -614,14 +713,17 @@
           </p>
 
           <div class="row g-4">
+
             <div class="col-lg-6">
               <div class="card card-soft h-100">
                 <div class="card-body">
+
                   <h3 class="h6 fw-bold mb-2">
                     Team
                   </h3>
 
                   <ul class="mb-0" id="teamList"></ul>
+
                 </div>
               </div>
             </div>
@@ -629,6 +731,7 @@
             <div class="col-lg-6">
               <div class="card card-soft h-100">
                 <div class="card-body">
+
                   <h3 class="h6 fw-bold mb-2">
                     Acknowledgments
                   </h3>
@@ -636,6 +739,7 @@
                   <ul class="mb-3" id="ackList"></ul>
 
                   <div class="d-flex flex-column flex-md-row gap-2 align-items-md-center justify-content-between">
+
                     <div class="text-muted small" id="repoLabel">
                       Project Repository
                     </div>
@@ -648,19 +752,24 @@
                       rel="noopener noreferrer">
                       Open Repository
                     </a>
+
                   </div>
                 </div>
               </div>
             </div>
+
           </div>
         </div>
       </section>
+
     </main>
 
     <!-- FOOTER -->
     <footer class="py-5">
       <div class="container small">
+
         <div class="row gy-4">
+
           <div class="col-md-4">
             <div class="footer-title">
               Academic Disclaimer
@@ -707,9 +816,9 @@
               Email
             </a>
           </div>
+
         </div>
 
-        <!-- RoadwayVR template attribution -->
         <div class="template-credit">
           <span id="templateCredit">
             This academic showcase template was developed by RoadwayVR.
@@ -723,6 +832,7 @@
             Learn more at RoadwayVR.com
           </a>
         </div>
+
       </div>
     </footer>
 
@@ -731,8 +841,7 @@
       src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
       crossorigin="anonymous">
     </script>
-
-    <!-- Project content is embedded here so this page can run without a separate config.js file. -->
+        <!-- Project content is embedded here so this page can run without a separate config.js file. -->
     <script>
 
 // config.js (Students edit only this file)
@@ -742,11 +851,7 @@ window.SITE_CONFIG = {
 
   hero: {
     profileImage: "assets/img/image1.jpg",
-
-    // NEW: course code tag shown above the course project pill
     courseTag: "SMRTTECH 4SC3",
-
-    // updated tagline text (big pill)
     tagline: "Mini Project A: Stage A1",
 
     studentName: "Krista McGhie, Khadija Adnan and Ayesha Mehmood",
@@ -763,22 +868,23 @@ window.SITE_CONFIG = {
     videoOverlaySuggestion:
       "Academic Project · Educational Use Only · Not Official City Work"
   },
-theme: {
-  heroBg: "#F5DCE6",
-  heroText: "#FFFFFF",
-  pageBg: "#FFF9F6",
-  accent: "#78917A"
-},
 
-dividers: {
-  dividerBg: "#DCE8D8",
-  dividerText: "#526653"
-},
+  theme: {
+    heroBg: "#F5DCE6",
+    heroText: "#FFFFFF",
+    pageBg: "#FFF9F6",
+    accent: "#78917A"
+  },
 
-footer: {
-  footerBg: "#78917A",
-  footerText: "#FFF9F6",
-  footerBorder: "#DCE8D8",
+  dividers: {
+    dividerBg: "#DCE8D8",
+    dividerText: "#526653"
+  },
+
+  footer: {
+    footerBg: "#78917A",
+    footerText: "#FFF9F6",
+    footerBorder: "#DCE8D8",
 
     homeLinkText: "RoadwayVR",
 
@@ -832,6 +938,7 @@ footer: {
 
   overview: {
     title: "Methodology",
+
     steps: [
       {
         title: "Step 1: Roadway Network Development (SUMO)",
@@ -858,6 +965,7 @@ footer: {
 
   implementation: {
     title: "Methodology Steps (Demo Modules)",
+
     modules: [
       {
         title: "Module 1: Roadway Network Development (SUMO)",
@@ -909,6 +1017,7 @@ footer: {
         src: "assets/img/image6.jpg",
         alt: "Speed-density comparison between the Base Scenario with 100% HDVs and Scenario 1 with 100% CAVs"
       },
+
       right: {
         title: "Scenario 1 (100% CAV)",
         src: "assets/img/image7.jpg",
@@ -917,6 +1026,7 @@ footer: {
     },
 
     discussionTitle: "Results & Discussion",
+
     discussionBullets: [
       "Base Scenario (100% HDV): Estimated free-flow speed of 4.39 m/s and jam density of 185.2 veh/km.",
       "Scenario 1 (100% CAV): Free-flow speed increased slightly to 4.46 m/s, while jam density decreased to 181.5 veh/km.",
@@ -928,13 +1038,23 @@ footer: {
 
   team: {
     title: "Team & Acknowledgments",
+
     subtitle:
       "Group 3 — KAK. This section identifies the team, project roles, tools, and acknowledgments.",
 
     members: [
-      { name: "Krista McGhie", role: "SUMO network + traffic simulation setup + road network, report writing Scenario" },
-      { name: "Khadija Adnan", role: "SUMO network + speed-density graphs + report writing + results interpretation" },
-      { name: "Ayesha Mehmood", role: "SUMO netwotk + traffic density analysis+ report Writing + website development" }
+      {
+        name: "Krista McGhie",
+        role: "SUMO network + traffic simulation setup + road network, report writing Scenario"
+      },
+      {
+        name: "Khadija Adnan",
+        role: "SUMO network + speed-density graphs + report writing + results interpretation"
+      },
+      {
+        name: "Ayesha Mehmood",
+        role: "SUMO netwotk + traffic density analysis+ report Writing + website development"
+      }
     ],
 
     acknowledgments: [
@@ -1083,7 +1203,6 @@ footer: {
 
       // Hero
       if (C.hero) {
-        // course tag (RWR 4013)
         const ct = el("courseTag");
         const tagText = (C.hero.courseTag || "").trim();
 
@@ -1271,6 +1390,7 @@ footer: {
             .map((step) => `
               <div class="col">
                 <div class="text-center h-100 px-2">
+
                   <img
                     src="${step.image || ""}"
                     alt="${step.title || ""}"
@@ -1283,6 +1403,7 @@ footer: {
                   <p class="tutorial-text text-muted mb-0">
                     ${step.text || ""}
                   </p>
+
                 </div>
               </div>
             `)
@@ -1330,8 +1451,10 @@ footer: {
 
               return `
                 <div class="row gy-4 mb-5">
+
                   <div class="col-lg-6 ${textColOrder} tutorial-text-col">
                     <div>
+
                       <h3 class="h4 mb-2">
                         ${m.title || ""}
                       </h3>
@@ -1339,6 +1462,7 @@ footer: {
                       <ul class="check-list">
                         ${bulletHtml}
                       </ul>
+
                     </div>
                   </div>
 
@@ -1348,6 +1472,7 @@ footer: {
                       alt="${m.title || ""}"
                       class="img-fluid tutorial-large-img">
                   </div>
+
                 </div>
               `;
             })
